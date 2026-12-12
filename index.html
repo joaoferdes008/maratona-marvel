@@ -1,0 +1,141 @@
+MARATONA-MARVEL/
+│
+├── index.html
+├── style.css
+└── script.js
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#090d18">
+
+    <title>Minha Maratona Marvel</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+
+            <span class="brand">MARVEL MARATHON</span>
+
+            <h1>Minha Maratona Marvel</h1>
+
+            <p>
+                Sua jornada até Vingadores: Doomsday começa aqui.
+            </p>
+
+            <div class="hero-date">
+                <span>PRÓXIMO DESTINO</span>
+                <strong>VINGADORES: DOOMSDAY</strong>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="progress-card">
+
+            <div class="progress-header">
+                <div>
+                    <span class="section-label">SUA JORNADA</span>
+                    <h2>Meu progresso</h2>
+                </div>
+
+                <div class="progress-number" id="count">
+                    0/16
+                </div>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="fill"></div>
+            </div>
+
+            <div class="progress-footer">
+                <span id="percent">0% concluído</span>
+                <span id="remaining">16 itens restantes</span>
+            </div>
+
+        </section>
+
+        <section class="movies-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">SEU GUIA</span>
+                    <h2>Lista de filmes e séries</h2>
+                </div>
+
+                <span class="total-badge">16 TÍTULOS</span>
+            </div>
+
+            <div class="filters">
+
+                <button class="filter active" data-filter="all">
+                    Todos
+                </button>
+
+                <button class="filter" data-filter="pending">
+                    Não assistidos
+                </button>
+
+                <button class="filter" data-filter="watched">
+                    Assistidos
+                </button>
+
+            </div>
+
+            <div class="movie-grid" id="movieList">
+
+                <!-- Os filmes serão carregados pelo JavaScript -->
+
+            </div>
+
+        </section>
+
+        <section class="goal-card">
+
+            <span class="section-label">O GRANDE OBJETIVO</span>
+
+            <h2>Vingadores: Doomsday</h2>
+
+            <p>
+                Complete sua maratona e prepare-se para o próximo capítulo da Marvel.
+            </p>
+
+            <div class="goal-date">
+                18 DE DEZEMBRO DE 2026
+            </div>
+
+        </section>
+
+        <div class="actions">
+
+            <button id="markAll" class="button-primary">
+                Marcar todos como assistidos
+            </button>
+
+            <button id="reset" class="button-secondary">
+                Limpar progresso
+            </button>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>MINHA MARATONA MARVEL © 2026</p>
+        <span>Seu progresso é salvo neste navegador.</span>
+    </footer>
+
+</body>
+</html>
